@@ -1,0 +1,4 @@
+/* Cleaned up App.css */
+.container {
+  @apply container-custom;
+}
